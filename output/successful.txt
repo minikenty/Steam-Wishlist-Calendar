@@ -79,7 +79,6 @@ Croak		2027-03-31
 Tides of Tomorrow 🌊		2026-04-22
 Canyons		2027-11-30
 Sol Cesto		2026-04-10
-The King is Watching		2025-07-21
 SWAPMEAT		2026-06-17
 Drill Core		2025-07-17
 ZERO PARADES: Director's Cut		2026-05-21
@@ -97,4 +96,5 @@ Machine Party		2026-07-30
 Inkblood		2027-12-31
 Ascenders: Beyond the Peak		2027-12-31
 Graveyard Keeper 2		2026-09-22
+It Takes Another Two		2028-12-31
 Coal Rush 1990		2027-03-31
